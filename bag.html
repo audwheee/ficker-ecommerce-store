@@ -16,8 +16,22 @@
       <div class="wrap nav">
         <a class="brand" href="index.html">ficker<span>.</span></a>
         <nav aria-label="Main navigation">
-          <a href="index.html">Home</a><a href="shop.html">Shop</a
-          ><a href="about.html">About</a><a href="contact.html">Contact</a
+          <a href="index.html">Home</a>
+          <div class="shop-nav">
+            <button
+              class="shop-toggle"
+              type="button"
+              aria-expanded="false"
+              aria-controls="shop-menu"
+            >
+              Shop <span aria-hidden="true">▾</span>
+            </button>
+            <div id="shop-menu" class="shop-menu" hidden>
+              <a href="category1.html">Möse</a><a href="category2.html">Hoden</a
+              ><a href="category3.html">Zicke</a>
+            </div>
+          </div>
+          <a href="about.html">About</a><a href="contact.html">Contact</a
           ><a href="bag.html" aria-current="page">Bag</a>
         </nav>
         <a class="baglink" href="bag.html">Bag <b id="count">0</b></a>
