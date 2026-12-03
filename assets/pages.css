@@ -639,3 +639,9 @@ details p {
     }
 
 }
+
+/* Shop disclosure: click/tap and keyboard accessible. */
+.shop-nav{position:relative;display:flex;align-items:center}.shop-toggle{border:0;background:none;color:inherit;font:inherit;padding:12px 0;cursor:pointer}.shop-menu{position:absolute;top:100%;left:-16px;min-width:180px;background:#151515;border:1px solid #555;box-shadow:0 8px 24px #0004;padding:8px;z-index:20}.shop-menu[hidden]{display:none}.shop-menu a{display:block!important;padding:10px 14px!important;color:white}.shop-menu a:hover,.shop-menu a:focus-visible{background:#ffcc00;color:#151515}.shop-toggle:focus-visible{outline:3px solid #ffcc00;outline-offset:3px}@media(max-width:760px){.nav nav{overflow:visible;flex-wrap:wrap}.shop-menu{left:0}}
+
+/* About: team portraits. Original image files are preserved. */
+.team .team-photo{display:block;width:100%;height:auto;aspect-ratio:1 / 1;object-fit:cover;object-position:center;border-radius:2px;margin-bottom:22px}.team .team-photo-rhys{object-position:center top}.team .team-photo-aud{object-position:center 25%}

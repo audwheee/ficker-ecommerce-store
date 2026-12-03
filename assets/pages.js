@@ -202,7 +202,7 @@ function renderCatalog() {
     const searchQuery = ($("#search")?.value || "")
         .toLowerCase()
         .trim();
-    const selectedCategory = $("#category")?.value || "";
+    const selectedCategory = catalog.dataset.category || $("#category")?.value || "";
 
     const sortMethod = $("#sort")?.value || "default";
 
@@ -288,7 +288,7 @@ switch (sortMethod) {
     if (results) {
 
         results.textContent =
-            `${filteredProducts.length} of ${PRODUCTS.length} products`;
+            `${filteredProducts.length} of ${PRODUCTS.filter(p => !catalog.dataset.category || p.category === catalog.dataset.category).length} products`;
 
     }
 
@@ -353,6 +353,8 @@ function renderBag() {
         return;
     }
 
+
+    if (enquireButton) enquireButton.hidden = false;
 
     bagContainer.innerHTML = entries.map(([id, quantity]) => {
 
@@ -683,7 +685,7 @@ function initializeFilters() {
         "Zicke"
     ];
 
-    if (validCategories.includes(category)) {
+    if (!$("#catalog")?.dataset.category && validCategories.includes(category)) {
 
         categorySelect.value = category;
 
@@ -1362,4 +1364,18 @@ if (document.readyState === "loading") {
 
     initializeShowcase();
 
+}
+
+// Accessible disclosure navigation shared by every page.
+const shopToggle = document.querySelector('.shop-toggle');
+const shopMenu = document.querySelector('.shop-menu');
+if (shopToggle && shopMenu) {
+  function closeShop() { shopToggle.setAttribute('aria-expanded', 'false'); shopMenu.hidden = true; }
+  shopToggle.addEventListener('click', () => {
+    const open = shopToggle.getAttribute('aria-expanded') !== 'true';
+    shopToggle.setAttribute('aria-expanded', String(open)); shopMenu.hidden = !open;
+  });
+  document.addEventListener('click', event => { if (!event.target.closest('.shop-nav')) closeShop(); });
+  document.addEventListener('keydown', event => { if (event.key === 'Escape' && !shopMenu.hidden) { closeShop(); shopToggle.focus(); } });
+  document.querySelector('.shop-nav').addEventListener('focusout', event => { if (!event.currentTarget.contains(event.relatedTarget)) closeShop(); });
 }

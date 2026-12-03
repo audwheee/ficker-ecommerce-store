@@ -471,6 +471,6 @@ PRODUCTS.forEach(product => {
         .padStart(2, "0");
 
     product.transparentImage =
-        `assets/images/transparent/${imageNumber}.png`;
+        product.image;
 
 });
