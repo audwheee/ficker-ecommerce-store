@@ -16,9 +16,23 @@
       <div class="wrap nav">
         <a class="brand" href="index.html">ficker<span>.</span></a>
         <nav aria-label="Main navigation">
-          <a href="index.html" aria-current="page">Home</a
-          ><a href="shop.html">Shop</a><a href="about.html">About</a
-          ><a href="contact.html">Contact</a><a href="bag.html">Bag</a>
+          <a href="index.html" aria-current="page">Home</a>
+          <div class="shop-nav">
+            <button
+              class="shop-toggle"
+              type="button"
+              aria-expanded="false"
+              aria-controls="shop-menu"
+            >
+              Shop <span aria-hidden="true">▾</span>
+            </button>
+            <div id="shop-menu" class="shop-menu" hidden>
+              <a href="category1.html">Möse</a><a href="category2.html">Hoden</a
+              ><a href="category3.html">Zicke</a>
+            </div>
+          </div>
+          <a href="about.html">About</a><a href="contact.html">Contact</a
+          ><a href="bag.html">Bag</a>
         </nav>
         <a class="baglink" href="bag.html">Bag <b id="count">0</b></a>
       </div>
@@ -40,107 +54,82 @@
             <a class="outline" href="about.html">Our philosophy</a>
           </div>
 
-<section class="hero-showcase"
-         id="hero-showcase"
-         aria-label="Product showcase">
+          <section
+            class="hero-showcase"
+            id="hero-showcase"
+            aria-label="Product showcase"
+          >
+            <div class="showcase-header">
+              <span class="showcase-label"> FICKER / PRODUCT COLLECTION </span>
 
-    <div class="showcase-header">
-
-        <span class="showcase-label">
-            FICKER / PRODUCT COLLECTION
-        </span>
-
-        <span id="showcase-counter">
-            01 / 30
-        </span>
-
-    </div>
-
-
-    <div class="showcase-stage">
-
-        <img
-            id="showcase-image"
-            src="assets/images/05.jpg"
-            alt="Möse Tastatur"
-            class="showcase-image"
-        >
-
-    </div>
-    <div class="showcase-info" id="showcase-info">
-
-        <p id="showcase-category"
-           class="showcase-category">
-            MÖSE / COMPUTER PERIPHERALS
-        </p>
-
-        <h2 id="showcase-name"
-            class="showcase-name">
-            Möse Tastatur
-        </h2>
-
-        <p id="showcase-type"
-           class="showcase-type">
-            Basic Keyboard
-        </p>
-
-        <div class="showcase-bottom">
-
-            <div>
-
-                <span class="showcase-price-label">
-                    UNIT PRICE
-                </span>
-
-                <p id="showcase-price"
-                   class="showcase-price">
-                    €89.99
-                </p>
-
+              <span id="showcase-counter"> 01 / 30 </span>
             </div>
 
-            <button
+            <div class="showcase-stage">
+              <img
+                id="showcase-image"
+                src="assets/images/05.jpg"
+                alt="Möse Tastatur"
+                class="showcase-image"
+              />
+            </div>
+            <div class="showcase-info" id="showcase-info">
+              <p id="showcase-category" class="showcase-category">
+                MÖSE / COMPUTER PERIPHERALS
+              </p>
+
+              <h2 id="showcase-name" class="showcase-name">Möse Tastatur</h2>
+
+              <p id="showcase-type" class="showcase-type">Basic Keyboard</p>
+
+              <div class="showcase-bottom">
+                <div>
+                  <span class="showcase-price-label"> UNIT PRICE </span>
+
+                  <p id="showcase-price" class="showcase-price">€89.99</p>
+                </div>
+
+                <button
+                  type="button"
+                  id="showcase-view"
+                  class="showcase-view"
+                  data-detail="5"
+                >
+                  Explore product ↗
+                </button>
+              </div>
+            </div>
+
+            <div class="showcase-controls">
+              <button
                 type="button"
-                id="showcase-view"
-                class="showcase-view"
-                data-detail="5">
-                Explore product ↗
-            </button>
-
-        </div>
-
-    </div>
-
-    <div class="showcase-controls">
-
-        <button type="button"
                 id="showcase-prev"
-                aria-label="Previous product">
-            &#8592;
-        </button>
+                aria-label="Previous product"
+              >
+                &#8592;
+              </button>
 
-        <button type="button"
+              <button
+                type="button"
                 id="showcase-pause"
-                aria-label="Pause slideshow">
-            &#10074;&#10074;
-        </button>
+                aria-label="Pause slideshow"
+              >
+                &#10074;&#10074;
+              </button>
 
-        <button type="button"
+              <button
+                type="button"
                 id="showcase-next"
-                aria-label="Next product">
-            &#8594;
-        </button>
+                aria-label="Next product"
+              >
+                &#8594;
+              </button>
+            </div>
 
-    </div>
-
-    <div class="showcase-progress">
-
-        <div id="showcase-progress-bar"></div>
-
-    </div>
-
-</section>
-
+            <div class="showcase-progress">
+              <div id="showcase-progress-bar"></div>
+            </div>
+          </section>
         </div>
       </section>
       <section class="wrap section">
@@ -160,19 +149,19 @@
               <p class="number">01 / 10 PRODUCTS</p>
               <h3>Möse</h3>
               <p>Computer peripherals</p>
-              <a href="shop.html?category=Möse">Explore collection ↗</a>
+              <a href="category1.html">Explore collection ↗</a>
             </article>
             <article>
               <p class="number">02 / 10 PRODUCTS</p>
               <h3>Hoden</h3>
               <p>Bags & sleeves</p>
-              <a href="shop.html?category=Hoden">Explore collection ↗</a>
+              <a href="category2.html">Explore collection ↗</a>
             </article>
             <article>
               <p class="number">03 / 10 PRODUCTS</p>
               <h3>Zicke</h3>
               <p>Phone accessories</p>
-              <a href="shop.html?category=Zicke">Explore collection ↗</a>
+              <a href="category3.html">Explore collection ↗</a>
             </article>
           </div>
         </div>
