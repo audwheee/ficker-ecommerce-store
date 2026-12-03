@@ -1,4 +1,9 @@
-bwisit ka talaha Rhys, sabi mo buto na tangaina paa lang nagawa mo eh kulang kulang buti nalang may backup web ako, hayp ka men...
+Project title: Ficker
 
--- Aud Di pa tapos to pero wala ng error sa Js, puro constraint na yan maawa kayo.
--- Rhys baka naman sakit na ng kamay ko kaka dutdot.
+Vercel link: 
+
+Group members:
+Barin, Audrey Camille Q. - Category 1
+Bolante, John Louise V. - Category 3
+Topacio, Joshua Rhys O. - Category 2
+
